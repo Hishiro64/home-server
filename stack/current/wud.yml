@@ -15,6 +15,8 @@ services:
       - WUD_TRIGGER_SMTP_MAILPIT_USER=Wud
       - WUD_TRIGGER_SMTP_MAILPIT_PASS=none
       - WUD_TRIGGER_SMTP_MAILPIT_TLS_ENABLED=false
+      - WUD_AUTH_ADMIN_USER=admin
+      - WUD_AUTH_ADMIN_PASSWORD=changeme
       # Check every day at 4:00 AM
       - 'WUD_WATCH_POLL=0 4 * * *'
       - 'WUD_TRIGGER_SMTP_MAILPIT_SIMPLETITLE=🚀 Update Available: $${container.name.charAt(0).toUpperCase() + container.name.slice(1)}'
