@@ -1,15 +1,17 @@
 version: "3"
 services:
+  # EOL
   filebrowser:
-    container_name: file-browser
+    container_name: filebrowser
     image: filebrowser/filebrowser:latest
     hostname: file-browser
     user: 1000:1000 # default
     restart: unless-stopped
     volumes:
       - /srv:/srv
-      - /srv/stacks/file-browser/filebrowser.db:/filebrowser.db
-      - /srv/stacks/file-browser/branding:/branding
+      - /srv/stacks/filebrowser/database/filebrowser.db:/database/filebrowser.db # $ touch filebrowser.db
+      - /srv/stacks/filebrowser/config:/config
+      - /srv/stacks/filebrowser/branding:/branding # Global Settings -> Branding directory path -> "/branding"
     ports:
       - 10001:80
     security_opt:
