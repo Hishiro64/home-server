@@ -35,7 +35,6 @@
   * [NFS-Server](current/nfs-server.yml)
   * [Suwayomi](current/suwayomi.yml)
   * [Audiobookshelf](current/audiobookshelf.yml)
-  * [Shelfmark-lite](current/shelfmark-lite.yml)
   * [Flatnotes-Enhanced](current/flatnotes-enhanced.yml)
   * [Baikal](current/baikal.yml)
 * 🪦 Graveyard Services
@@ -55,3 +54,4 @@
   * [Radicale](retired/radicale.yml)
   * [Xandikos](retired/xandikos.yml)
   * [Opengist](retired/opengist.yml)
+  * [Shelfmark-lite](retired/shelfmark-lite.yml)
