@@ -19,9 +19,10 @@ services:
       - STASH_METADATA=/metadata/
       - STASH_CACHE=/cache/
       - STASH_PORT=10005
+      ## Set your timezone, e.g. America/New_York or Europe/Berlin
+      ## see https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+      - TZ=America/New_York
     volumes:
-      - /etc/localtime:/etc/localtime:ro
-      
       ## Keep configs, scrapers, and plugins here.
       -  /srv/stacks/stash/config:/root/.stash
       ## Point this at your collection.
