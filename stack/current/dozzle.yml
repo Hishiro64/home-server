@@ -7,8 +7,12 @@ services:
       - 10002:10002
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
+      - dozzle_data:/data
     environment:
       - DOZZLE_HOSTNAME=Server
       - "DOZZLE_ADDR=:10002"
       - DOZZLE_NO_ANALYTICS=true
     restart: always
+
+volumes:
+  dozzle_data:
