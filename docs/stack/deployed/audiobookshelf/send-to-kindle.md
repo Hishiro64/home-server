@@ -3,7 +3,7 @@
 Mail addressed outside our domain has to be relayed. A good example of this would be the *Send to Kindle* option. It has to be delivered to `@kindle.com`. Mailpit can do this for us and the compose file is already setup to handle these domains. But rather than relaying the message from Mailpit to `smtp.gmail.com` to do the transfer, we can just use it directly instead. Both Amazon and Google will scan your EPUBs anyways. You should do this if this is the only service that uses SMTP.
 
 ## SMTP Configuration (Gmail) 
-If you use Gmail to log in to Amazon, just use that email for using Google's SMTP server. If not, put your Gmail in the allow list from Personal Document Settings inside Amazon.
+If you use Gmail to log in to Amazon, just use that email for using Google's SMTP server. If not, put your Gmail in the allow list from Personal Document Settings from inside Amazon.
 
 ```yml
 SMTP_ADDRESS: smtp.gmail.com
