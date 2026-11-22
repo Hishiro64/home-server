@@ -1,7 +1,7 @@
 services:
   gitea:
     container_name: gitea
-    image: docker.gitea.com/gitea:28.2.0
+    image: docker.gitea.com/gitea:28.4.0
     restart: always
     ports:
       - "10010:3000"
