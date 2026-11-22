@@ -46,7 +46,7 @@ Contains my config files, docker compose files, and documentation for setting up
 <!--te-->
 ## 🪂 Deployment
 ![hardware](/docs/assets/hardware.jpg)
-I'm currently running with Bookworm on a Pi 4 for the last 2.5 years with a 4TB Samsung drive. I have deployed this same setup on Bullseye for around 9 months, no noticeable issues with a 1TB Kingston drive. The larger Samsung drive requires some [initial setup](docs/SSD/SATA%20SSD%20Setup.md) to get it fully up and running, documented in this repository. Nevertheless, I am not an expert, use this entire reference at your own risk. I don't always show or follow best practices. Some information may be out of date. I have updated this reference lightly for the initial setup with Bookworm. This repository is mainly for me, but you may find it useful for your own ventures.
+I'm currently running with Bookworm on a Pi 4 for the last 3 years with a 4TB Samsung drive. I have deployed this same setup on Bullseye for around 9 months, no noticeable issues with a 1TB Kingston drive. The larger Samsung drive requires some [initial setup](docs/SSD/SATA%20SSD%20Setup.md) to get it fully up and running, documented in this repository. Nevertheless, I am not an expert, use this entire reference at your own risk. I don't always show or follow best practices. Some information may be out of date. I have updated this reference lightly for the initial setup with Bookworm. This repository is mainly for me, but you may find it useful for your own ventures.
 
 ## 🌴 Tree Map
 
@@ -75,14 +75,15 @@ I'm currently running with Bookworm on a Pi 4 for the last 2.5 years with a 4TB 
 │   └── 📁 snippets
 ├── 📁 calibre-web-automated
 │   ├── 📁 calibre-library
-│   ├── 📁 calibre-library:ro (shelfmark-lite)
 │   ├── 📁 config
 │   └── 📁 cwa-book-ingest
 ├── 📁 dufs
 │   └── 📁 homer:ro
-├── 📁 file-browser
+├── 📁 filebrowser
 │   ├── 📁 branding
-│   └── 📁 filebrowser.db
+│   ├── 📁 config
+│   └── 📁 database
+│       └── 🗄️ filebrowser.db
 ├── 📁 flatnotes-enhanced
 │   └── 📁 data
 ├── 📁 gitea
@@ -111,19 +112,16 @@ I'm currently running with Bookworm on a Pi 4 for the last 2.5 years with a 4TB 
 ├── 📁 netdata
 │   └── 📁 netdataconfig
 ├── 📁 nfs-server
-│   └── 📁 share:ro
+│   └── 📁 nfs-share:ro
 ├── 📁 qbittorrent
 │   ├── 📁 config
 │   └── 📁 downloads
 ├── 📁 samba
 │   ├── 📁 data
-│   └── 📁 Serva:ro
+│   └── 📁 smb-share:ro
 ├── 📁 scrutiny
 │   └── 📁 config
 ├── 📁 seerr
-├── 📁 shelfmark-lite
-│   ├── 📁 books
-│   └── 📁 config
 ├── 📁 stash
 │   ├── 📁 blobs
 │   ├── 📁 cache

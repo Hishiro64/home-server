@@ -88,7 +88,7 @@ These are in use for the time being and may not follow guidelines:
 | **Scrutiny** | `Alert <alert@noreply.scrutiny.server.home.arpa>` | None |
 | **Calibre-web-automated** | `Your eBook <ebook@noreply.calibre-web-automated.server.home.arpa>` | `Calibre-web-automated` |
 | **Audiobookshelf** | `Your eBook <ebook@noreply.audiobookshelf.server.home.arpa>` | `Audiobookshelf` |
-| **Shelfmark-lite** | `Shelfmark-lite <service@noreply.shelfmark-lite.server.home.arpa>` | `Shelfmark-lite` |
+<!-- | **Shelfmark-lite** | `Shelfmark-lite <service@noreply.shelfmark-lite.server.home.arpa>` | `Shelfmark-lite` | -->
 
 Use the CardDAV server or download the service account address book 
 <a href="/home-server/stack/deployed/mailpit/assets/service-accounts.vcf" download>

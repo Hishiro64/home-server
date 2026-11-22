@@ -7,6 +7,8 @@ filters:
     tags: Ariang
   - match: "Container: audiobookshelf"
     tags: Audiobookshelf
+  - match: "Container: baikal"
+    tags: Baikal
   - match: "Container: beszel"
     tags: Beszel
   - match: "Container: beszel-agent"
@@ -21,12 +23,12 @@ filters:
     tags: Dozzle
   - match: "Container: dufs-homer"
     tags: Dufs-Homer
-  - match: "Container: dufs-samba"
-    tags: Dufs-Samba
+  - match: "Container: dufs-smb"
+    tags: Dufs-Smb
   - match: "Container: dufs-nfs"
     tags: Dufs-Nfs
-  - match: "Container: file-browser"
-    tags: File-Browser
+  - match: "Container: filebrowser"
+    tags: Filebrowser
   - match: "Container: flatnotes-enhanced"
     tags: Flatnotes-Enhanced
   - match: "Container: gitea"
@@ -59,8 +61,6 @@ filters:
     tags: Netdata
   - match: "Container: nfs-server"
     tags: Nfs-Server
-  - match: "Container: opengist"
-    tags: Opengist
   - match: "Container: qbittorrent"
     tags: Qbittorrent
   - match: "Container: qdirstat"
@@ -71,8 +71,6 @@ filters:
     tags: Scrutiny
   - match: "Container: seerr"
     tags: Seerr
-  - match: "Container: shelfmark-lite"
-    tags: Shelfmark-Lite
   - match: "Container: stash"
     tags: Stash
   - match: "Container: suwayomi"
@@ -83,5 +81,3 @@ filters:
     tags: Wg-Easy
   - match: "Container: wud"
     tags: Wud
-  - match: "Container: baikal"
-    tags: Baikal
