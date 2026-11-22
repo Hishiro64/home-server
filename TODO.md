@@ -62,8 +62,9 @@
 * [ ] Look into Logseq again
 * [ ] Look into ArchiSteamFarm
 * [ ] Fix non-available overlapping IPv4 addresses when too many containers are deployed
+    * Grouping multiple services in a single compose file helps lower the number
 * [ ] Look for management solutions for services on new machines
-* [ ] Look into Continuwuity and Tuwunel
+* [ ] Look into Continuwuity and Tuwunel (ssl needed for Android, like FluffyChat)
 ### DNS
 * [ ] Look into DNS nonsense (Recursive DNS and DoT/DoH), Technitium DNS, Pi-hole **[R]** (reserved in homer under Pi-hole)
   * [ ] Look into setting a `*server.home.arpa` hostname
