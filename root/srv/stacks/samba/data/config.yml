@@ -13,10 +13,10 @@ global:
   - "server min protocol = SMB3_11"
 
 share:
-  - name: Serva
-    comment: Serves Files
+  - name: smb-share
+    comment: Read-only SMB share
     validusers: admin
-    path: /samba/Serva
+    path: /samba/smb-share
     browsable: yes
     readonly: yes
     guestok: no
