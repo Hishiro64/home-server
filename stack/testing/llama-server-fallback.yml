@@ -1,0 +1,17 @@
+services:
+  llama-server-fallback:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    container_name: llama-server-fallback
+    ports:
+      - "8080:8080"
+    command:
+      - -hf
+      - tensorblock/tiny-llama3-test-GGUF:Q2_K
+      - --grammar
+      - 'root ::= ""'
+      - -n
+      - "0"
+      - --host
+      - 0.0.0.0
+      - --jinja
+    restart: unless-stopped
