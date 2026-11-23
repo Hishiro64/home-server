@@ -15,5 +15,5 @@ services:
       LLAMA_ARG_CTX_SIZE: 512 # 8192
       LLAMA_ARG_N_PARALLEL: 1
       LLAMA_ARG_THREADS: 1
-      #LLAMA_ARG_UI: false
+      LLAMA_ARG_UI: false
     restart: unless-stopped
