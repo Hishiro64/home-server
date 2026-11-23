@@ -5,13 +5,13 @@ services:
     ports:
       - "8080:8080"
     command:
-      - -hf
-      - tensorblock/tiny-llama3-test-GGUF:Q2_K
       - --grammar
-      - 'root ::= ""'
-      - -n
-      - "0"
-      - --host
-      - 0.0.0.0
-      - --jinja
+      - 'root ::= ""' # BNF grammar rule root has the form of a empty string 
+    environment:
+      LLAMA_ARG_N_PREDICT: 0 # Predict 0 tokens
+      LLAMA_ARG_HOST: '0.0.0.0'
+      LLAMA_ARG_HF_REPO: 'tensorblock/tiny-llama3-test-GGUF:Q2_K' # 'tensorblock/SmolLM2-360M-Instruct-GGUF' is < 400mb ram
+      LLAMA_ARG_CTX_SIZE: 4096
+      LLAMA_ARG_JINJA: true
+      #LLAMA_ARG_UI: false
     restart: unless-stopped
