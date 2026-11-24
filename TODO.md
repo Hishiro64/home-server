@@ -53,17 +53,19 @@
 * [ ] Look into Archivebox
 * [ ] Service for Public ip change notifications
 * [ ] Container that restarts LanguageTool every 24hrs
-* [ ] Pick a grocery container
+* [ ] Pick a grocery container (Grocy, Koffan, KitchenOwl, Mealie, Tandoor Recipes)
 * [ ] Look into romM
 * [ ] Look into gitwatch
 * [ ] Look into getting a working dedicated flaresolverr or byparr for suwayomi & shelfmark
 * [ ] Add memory usage limits to containers that have poor garbage collection.
 * [ ] Look into Stalwart
-* [ ] Look into Logseq again
+* [ ] Look into Logseq OG again and DB version 
 * [ ] Look into ArchiSteamFarm
 * [ ] Fix non-available overlapping IPv4 addresses when too many containers are deployed
-    * Grouping multiple services in a single compose file helps lower the number
+    * Grouping multiple services in a single compose file helps lower the number.
+    * Having single service and deployed compose file directories would be a good idea.
 * [ ] Look for management solutions for services on new machines
+    * Server hostname may have to change.
 * [ ] Look into Continuwuity and Tuwunel (ssl needed for Android, like FluffyChat)
 * [ ] Look into Paseo
 ### DNS
