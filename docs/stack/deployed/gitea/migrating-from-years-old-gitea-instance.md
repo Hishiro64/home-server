@@ -5,11 +5,13 @@
 
 This is for people who have a Gitea instance running for several years pinned on a tag.
 
-Since then, environment variables have changed around and breaking changes have been introduced. Jumping directly to the latest stable on the existing stack could create *problems* which you don't want to find out since you're already reading this. The suggested approach would be to manually update through each minor release back to back, reviewing the changes and migration notes each time. This would mitigate the likelihood of unforeseen problems outside our control. You may be on a release that's a few years old, thus that route would be in advised. Outside of changelogs, docs are not readily accessible for very old releases. Successfully updating the compose file, reviewing each intermediate deployment, and sanity checking each time, may not be doable. It's also not worth your data and risking your infrastructure.
+Since then, environment variables have changed around and breaking changes have been introduced. Jumping directly to the latest stable on the existing stack could create *problems* you don't want to find out since you're already reading this. The suggested approach would be to manually update through each minor release back to back, reviewing the changes and migration notes each time. 
+
+This would mitigate the likelihood of unforeseen problems outside our control. But you may be on a release that's a few years old, thus that route would be in advised. Outside of changelogs, docs are not readily accessible for very old releases. Successfully updating the compose file, reviewing each intermediate deployment, and sanity checking each time, may not be doable. It's also not worth your data and risking your infrastructure.
 
 A safer alternative would be to close off and slate the existing instance. Create a new compose file based on latest stable on a fresh new stack, then migrate every repository manually (or use the [Gitea Importer CLI](https://gitea.com/gitea/importer) when it's usable). A repository and content migration should cover most peoples use cases. It would be wise to treat this migration as if you are switching git providers. For such a large jump, you will have to review everything from scratch anyway.
 
-I'll be using `gitea:1.21.11` as an example. It's a little over 2 years old. Since this is an ancient release, Docs can be found as tar archives, like the such: `gitea-docs-1.21.11.tar.gz`. If you need old docs, you can find them [here](https://dl.gitea.com/gitea/). The compose file was edited from the example template at the time. We'll be migrating to the latest release, which at the time is `gitea:1.27.3`. Replace `1.27.3` with the current stable release on your end.
+I'll be using `gitea:1.21.11` as an example. It's a little over 2 years old. Since this is an ancient release, Docs can be found as tar archives, like the such: `gitea-docs-1.21.11.tar.gz`. If you need old docs, you can find them [here](https://dl.gitea.com/gitea/). The compose file was edited from the example template at the time. We'll be migrating to the latest release, which at the time is `gitea:28.4.0`. Replace `28.4.0` with the current stable release on your end.
 
 ## Slate the Current Gitea Instance
 
@@ -154,7 +156,7 @@ Under our stack called "gitea" we can now update our stack identically to how it
     services:
       gitea:
         container_name: gitea
-        image: docker.gitea.com/gitea:1.27.3
+        image: docker.gitea.com/gitea:28.4.0
         restart: always
         ports:
           - "10010:3000"
@@ -167,15 +169,15 @@ Under our stack called "gitea" we can now update our stack identically to how it
           - USER_UID=1000
           - USER_GID=1000
           # Added
-          - APP_NAME=Tea
+          - 'APP_NAME=Gitea'
           # Enable this to migrate from a slated Gitea instance
-          - GITEA__migrations__ALLOW_LOCALNETWORKS=true
+          - GITEA__security__ALLOWED_HOST_LIST=192.168.1.0/24:3001
           # SMTP
           - GITEA__mailer__ENABLED=true
           - GITEA__mailer__PROTOCOL=smtp
           - GITEA__mailer__SMTP_ADDR=192.168.1.200
           - GITEA__mailer__SMTP_PORT=1025
-          - GITEA__mailer__FROM="Tea <service@noreply.gitea.server.home.arpa>"
+          - GITEA__mailer__FROM="Gitea <service@noreply.gitea.server.home.arpa>"
           - GITEA__mailer__USER=Gitea
           - GITEA__mailer__PASSWD=none
           # Mail

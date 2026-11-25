@@ -16,7 +16,7 @@ services:
       # Added
       - 'APP_NAME=Gitea'
       # Enable this to migrate from a slated Gitea instance
-      #- GITEA__migrations__ALLOW_LOCALNETWORKS=true # Deprecated: https://github.com/go-gitea/gitea/pull/39426, Use ALLOWED_HOST_LIST instead 
+      #- GITEA__security__ALLOWED_HOST_LIST=192.168.1.0/24:3001
       # SMTP
       - GITEA__mailer__ENABLED=true
       - GITEA__mailer__PROTOCOL=smtp
