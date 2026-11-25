@@ -59,7 +59,7 @@
 * [ ] Look into getting a working dedicated flaresolverr or byparr for suwayomi & shelfmark
 * [ ] Add memory usage limits to containers that have poor garbage collection.
 * [ ] Look into Stalwart
-* [ ] Look into Logseq OG again and DB version 
+* [ ] Look into Logseq OG again, DB version, and fork: https://github.com/yshalsager/logseq-selfhost 
 * [ ] Look into ArchiSteamFarm
 * [ ] Fix non-available overlapping IPv4 addresses when too many containers are deployed
     * Grouping multiple services in a single compose file helps lower the number.
@@ -67,7 +67,10 @@
 * [ ] Look for management solutions for services on new machines
     * Server hostname may have to change.
 * [ ] Look into Continuwuity and Tuwunel (ssl needed for Android, like FluffyChat)
+* [ ] Look into Sable
 * [ ] Look into Paseo
+* [ ] Look into litellm
+* [ ] Retire Flatnotes-Enhanced
 ### DNS
 * [ ] Look into DNS nonsense (Recursive DNS and DoT/DoH), Technitium DNS, Pi-hole **[R]** (reserved in homer under Pi-hole)
   * [ ] Look into setting a `*server.home.arpa` hostname
