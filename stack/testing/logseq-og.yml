@@ -1,0 +1,7 @@
+version: '3.9'
+services:
+    logseq-og:
+        image: 'ghcr.io/logseq/logseq-webapp:latest'
+        container_name: logseq-og
+        ports:
+            - '3005:80' # Needs SSL

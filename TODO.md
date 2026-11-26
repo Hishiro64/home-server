@@ -66,11 +66,12 @@
     * Having single service and deployed compose file directories would be a good idea.
 * [ ] Look for management solutions for services on new machines
     * Server hostname may have to change.
-* [ ] Look into Continuwuity and Tuwunel (ssl needed for Android, like FluffyChat)
+* [ ] Look into Continuwuity and Tuwunel (SSL needed for Android, like FluffyChat)
 * [ ] Look into Sable
 * [ ] Look into Paseo
 * [ ] Look into litellm
 * [ ] Retire Flatnotes-Enhanced
+* [ ] Look into Memos again.
 ### DNS
 * [ ] Look into DNS nonsense (Recursive DNS and DoT/DoH), Technitium DNS, Pi-hole **[R]** (reserved in homer under Pi-hole)
   * [ ] Look into setting a `*server.home.arpa` hostname
@@ -83,7 +84,7 @@
   * [ ] Completely redo `/stack/README.md`
     * [ ] Add benchmarks and results
   * [ ] Completely redo all email docs
-  * [ ] Self Generating Changelog (git-clif)
+  * [ ] Self Generating Changelog (git-cliff)
   * [ ] Keep a map crisscross directories (smb & nfs4 -> smb-share:ro)
   #### Event: Immich stack update created memory starvation scenario (7/30/2026)
   * [ ] Document soft recovery solutions properly in case the memory starvation event experienced today occurs again.
