@@ -22,13 +22,20 @@ services:
     volumes:
       - continuwuity_data:/var/lib/continuwuity
       #- ./continuwuity-resolv.conf:/etc/resolv.conf # use custom resolvers rather than Docker's
-      #- ./continuwuity.toml:/etc/continuwuity.toml
+      - /srv/stacks/continuwuity/config/continuwuity.toml:/etc/continuwuity.toml
+      # certs
+      - /srv/stacks/continuwuity/certs/server.crt:/certs/server.crt:ro
+      - /srv/stacks/continuwuity/certs/server.key:/certs/server.key:ro
     environment:
-      CONTINUWUITY_SERVER_NAME: server.home.arpa # EDIT THIS
+      CONTINUWUITY_SERVER_NAME: server.home.arpa # EDIT THIS, This CANNOT be changed later without a data wipe
       CONTINUWUITY_DATABASE_PATH: /var/lib/continuwuity
       CONTINUWUITY_ADDRESS: 0.0.0.0
       CONTINUWUITY_PORT: 8008
-      #CONTINUWUITY_CONFIG: '/etc/continuwuity.toml' # Uncomment if you mapped config toml above
+      CONTINUWUITY_CONFIG: '/etc/continuwuity.toml' # Uncomment if you mapped config toml above # https://continuwuity.org/reference/config
+      # Additional Config
+      CONTINUWUITY_NEW_USER_DISPLAYNAME_SUFFIX: ☕
+      CONTINUWUITY_TLS__CERTS: /certs/server.crt
+      CONTINUWUITY_TLS__KEY: /certs/server.key
 
       ## (Optional) Serve .well-known files to tell others to reach Continuwuity on port :443
       ## If you do this, remove all routes to port :8448 on your reverse proxy
