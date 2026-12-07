@@ -13,7 +13,7 @@
 * ### Storage
     I would recommend using a SATA drive. See [here](/docs/SSD/Storage%20Considerations.md) for a small rundown of drive types. Before scaling, [plan it out](/docs/SSD/Storage%20Plan.md), and read [this](/docs/SSD/SATA%20SSD%20Setup.md) for previewing how a SATA SSD would be setup. Please arrange to your setup. Here are my recommendations.
     * [Kingston 960GB A400 SATA3 2.5" Internal SSD SA400S37/960G](https://www.amazon.com/Kingston-240GB-Solid-SA400S37-240G/dp/B079XC5PVV/) (9 months with no issues on Bullseye, with no external power)
-    * [SAMSUNG 870 EVO 4TB 2.5 Inch SATA III Internal SSD (MZ-77E4T0B/AM)](https://www.amazon.com/SAMSUNG-Inch-Internal-MZ-77E4T0B-AM/dp/B08QBL36GF/) (2.5 years in, currently using on Bookworm, no issues, with no external power)
+    * [SAMSUNG 870 EVO 4TB 2.5 Inch SATA III Internal SSD (MZ-77E4T0B/AM)](https://www.amazon.com/SAMSUNG-Inch-Internal-MZ-77E4T0B-AM/dp/B08QBL36GF/) (3 years in, currently using on Bookworm, no issues, with no external power) **Bought at $169.99 with Prime Day deal**
         * [StarTech.com USB 3.1 to 2.5" SATA Hard Drive Adapter ](https://www.amazon.com/StarTech-com-SATA-USB-Cable-USB3S2SAT3CB/dp/B00XLAZODE/) 
     * [SanDisk 128GB Extreme microSDXC UHS-I Memory Card with Adapter](https://www.amazon.com/SanDisk-Extreme-microSDXC-Memory-Adapter/dp/B09X7BK27V/)
 * ### Recommended
@@ -35,10 +35,10 @@
     The server will be running headless, but in the case where you get locked out of SSH or need to debug without a network connection, it will be a lifesaver.
     * [Amazon Basics Flexible and Durable Micro HDMI Cable (18Gpbs, 4K/60Hz) - 6 Feet, Black](https://www.amazon.com/Amazon-Basics-Flexible-Durable-18Gpbs/dp/B07KSDB25X/)
 
-    You should probably just use tape. 
+    For attaching the SSD to the case, you should probably just use tape. 
      * [VELCRO Brand ONE-WRAP Cable Ties](https://www.amazon.com/VELCRO-Brand-Cable-Ties-100Pk/dp/B001E1Y5O6/)
 
-    The SATA connection on the adapter I use, does get a bit toasty. Unnecessary, but did put a heatsink on it anyway. If you're using the same case as I am, you can use the black heatsink it comes with for the adapter. Any would do. 
+    The SATA connection on the adapter I use, does get a bit toasty. I did put a heatsink on it anyway, won't do any harm. If you're using the same case as I am, you can use the black heatsink it comes with for the adapter. Any would do. After more than 3 years, that hot region has bowed from constant use.
     * [Raspberry Pi 4b Heatsink](https://www.amazon.com/Raspberry-Heatsink-Aluminum-Conductive-Adhesive/dp/B07ZLZRDXZ/)
 
 # Note about the Raspberry Pi 5

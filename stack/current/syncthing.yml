@@ -2,7 +2,7 @@
 version: "3"
 services:
   syncthing:
-    container_name: syncthing # For android don't use play store, use this instead: https://github.com/researchxxl/syncthing-android 
+    container_name: syncthing # For android don't use the play store app, use this instead: https://github.com/researchxxl/syncthing-android 
     image: syncthing/syncthing
     hostname: syncthing-server
     ports:
