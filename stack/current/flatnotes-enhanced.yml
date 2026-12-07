@@ -15,3 +15,4 @@ services:
             - FLATNOTES_BRAND_ACCENT=#3C7886FF
         volumes:
             - '/srv/stacks/flatnotes-enhanced/data:/data'
+        restart: unless-stopped

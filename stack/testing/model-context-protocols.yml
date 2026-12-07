@@ -24,14 +24,15 @@ services:
     restart: unless-stopped
     
   filesystem-mcp:
-    command: '-transport http -port 3002 /data'
+    command: '-transport http -port 3002 /commonplace'
     image: 'danielapatin/mcp-filesystem:latest'
     container_name: filesystem-mcp
     user: "1000:1000"
     ports:
       - '3002:3002'
     volumes:
-      - /srv/stacks/flatnotes-enhanced/data:/data:ro # Read only for my notes
+      #- /srv/stacks/flatnotes-enhanced/data:/data:ro # Read only for my notes
+      - /srv/stacks/syncthing/graphs/commonplace:/commonplace:ro # Read only for graph based notes
 
   gitea-mcp:
     image: docker.gitea.com/gitea-mcp-server:latest

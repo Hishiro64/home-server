@@ -6,12 +6,12 @@ services:
     image: syncthing/syncthing
     hostname: syncthing-server
     ports:
-      - 8384:8384 # Web UI
+      - 8384:8384 # Web UI # Open in a incog window since autofill will force apply on some fields  
       - 22000:22000/tcp # TCP file transfers
       - 22000:22000/udp # QUIC file transfers
       - 21027:21027/udp # Receive local discovery broadcasts
     volumes:
-      - /srv/stacks/syncthing:/var/syncthing
+      - /srv/stacks/syncthing:/var/syncthing # Home directory # contains: ./config & synced folders
     environment:
       - PUID=1000
       - PGID=1000
