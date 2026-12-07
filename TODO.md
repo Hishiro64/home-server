@@ -64,7 +64,7 @@
 * [ ] Fix non-available overlapping IPv4 addresses when too many containers are deployed
     * Grouping multiple services in a single compose file helps lower the number.
     * Having single service and deployed compose file directories would be a good idea.
-* [ ] Look for management solutions for services on new machines
+* [ ] Look for management solutions for services on new machines (bare-metal and QEMU/KVM based)
     * Server hostname may have to change.
 * [ ] Look into Continuwuity and Tuwunel (SSL needed for Android, like FluffyChat)
 * [ ] Look into Sable
